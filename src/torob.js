@@ -128,11 +128,13 @@ export async function torobGet(path, params = {}) {
   for (let attempt = 0; attempt < 3; attempt++) {
     lastCall = Date.now();
     let res;
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs());
     try {
       res = await fetch(url, {
         headers: { accept: "application/json", "user-agent": UA },
         redirect: "manual",
-        signal: AbortSignal.timeout(timeoutMs()),
+        signal: controller.signal,
       });
     } catch (err) {
       const name = err instanceof Error ? err.name : "";
@@ -140,6 +142,8 @@ export async function torobGet(path, params = {}) {
         throw new Error(`Torob request timed out after ${timeoutMs()} ms`);
       }
       throw err;
+    } finally {
+      clearTimeout(timer);
     }
     if (res.status >= 300 && res.status < 400) {
       throw new Error("Torob redirected away from the API host");
