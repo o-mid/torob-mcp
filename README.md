@@ -6,62 +6,48 @@ Read-only MCP server for [Torob](https://torob.com/). Search, cheapest price in 
 
 This project is not affiliated with Torob.
 
-## Use it
+The framework version of this work is [mcp-connector-kit](https://github.com/o-mid/mcp-connector-kit).
 
-The server is already running. Add this URL in your agent. No API key, no install.
+## Quickstart
 
-```
-https://torob-mcp-production.up.railway.app/mcp
-```
-
-Then ask in normal language. “Cheapest wireless headphones under 2 million toman” is enough. The agent calls Torob and answers with prices in Toman.
-
-### Cursor
-
-Open Cursor Settings, then MCP, and add a new server. Or put this in `~/.cursor/mcp.json` (all projects) or `.cursor/mcp.json` (this project only):
-
-```json
-{
-  "mcpServers": {
-    "torob": {
-      "url": "https://torob-mcp-production.up.railway.app/mcp"
-    }
-  }
-}
-```
-
-Save and reload. Torob should show up under MCP tools.
-
-### Claude
-
-On claude.ai or Claude Desktop: Customize, then Connectors, then Add custom connector. Paste the URL above. Leave OAuth empty. This server has no login.
-
-In Claude Code:
+Needs Node 18 or newer. There are no npm dependencies.
 
 ```bash
-claude mcp add --transport http torob https://torob-mcp-production.up.railway.app/mcp
+git clone https://github.com/o-mid/torob-mcp.git
+cd torob-mcp
+npm test
+node src/index.js --http 8787
 ```
 
-On a Team or Enterprise plan, an owner adds the connector first. Each person then connects it from Customize.
+`npm test` replays recorded Torob responses and does not call the network. I ran it on Node 24.24.0: 15 tests, 15 passed.
 
-### ChatGPT
+In another terminal:
 
-ChatGPT only accepts a public HTTPS address, which this is.
+```bash
+curl -sS http://127.0.0.1:8787/health
+curl -sS -X POST http://127.0.0.1:8787/mcp \
+  -H 'content-type: application/json' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"quickstart","version":"0"}}}'
+```
 
-Open Settings, then Apps (or Connectors). Turn on Developer mode under Advanced. Create a connector, name it Torob, paste the URL, and choose no authentication. In a new chat, enable that connector before you ask.
+Health returned `{"ok":true,"name":"torob-mcp","version":"0.2.0"}`. Initialize returned serverInfo `torob-mcp` `0.2.0`. A live `search_torob` call for `هدفون بی سیم` returned two cards, the first priced `2990000` Toman.
 
-The menu has moved around. If you do not see Developer mode under Connectors, look under Settings, then Security.
+Stdio is the default when `--http` is omitted:
 
-### Other agents
+```bash
+node src/index.js
+```
 
-Any client that takes a remote MCP URL can use the same address. Pick Streamable HTTP if it asks for a transport. There is no token to paste.
+Point a local MCP client at that command. Example config: [examples/mcp.json](examples/mcp.json). For HTTP, use `http://127.0.0.1:8787/mcp` and Streamable HTTP if the client asks for a transport.
+
+The URL `https://torob-mcp-production.up.railway.app/mcp` returned HTTP 404 `Application not found` when checked for this README. Run the server locally.
 
 ## Tools
 
 | Tool | What it answers |
 |---|---|
 | `torob_suggest` | Vague wording to real search phrases |
-| `search_torob` | Cards: cheapest Toman price, shop count, URL. Optional `brand_id` with a category |
+| `search_torob` | Cards: cheapest Toman price, shop count, URL. Needs `query` or `category_id`. Optional `brand_id` with a category |
 | `browse_category` | One category, plus child categories |
 | `search_filters` | Category ids and the price span for a query |
 | `product_details` | Price range, category, brand, key specs |
@@ -89,15 +75,27 @@ Torob does not publish buyer reviews (score, date, likes, pros and cons) or a pr
 
 ![How a question reaches Torob](assets/how-it-works.png)
 
-Nothing is stored as a product database. Each call reads Torob's public API. A response is kept in memory for 3 minutes so a follow-up question does not hit Torob again immediately. After that, the next call reads Torob again. Prices, stock, and shop lists change on Torob's side whenever they change there.
+Nothing is stored as a product database. Each call reads Torob's public API at `https://api.torob.com`. A response is kept in memory for 3 minutes so a follow-up question does not hit Torob again immediately. After that, the next call reads Torob again. The in-memory cache holds at most 200 URLs. Prices, stock, and shop lists change on Torob's side whenever they change there.
 
-GitHub Actions runs `scripts/verify.mjs` against the live endpoint every hour. A red run means the endpoint or Torob's response shape broke. That is the signal to update the server. The action does not refresh prices on a schedule. Prices refresh when someone asks.
+## Known limits
+
+- Read-only. The process listens on `0.0.0.0` in HTTP mode and has no login.
+- Outbound HTTP is limited to `https://api.torob.com`. Redirects off that host are rejected.
+- Each Torob request times out after 10 seconds. HTTP request bodies over 64 KiB are rejected. Torob responses over 2,000,000 bytes are rejected.
+- Query strings are capped at 200 characters. `get_products_batch` accepts at most 10 ids.
+- `npm test` is offline. `node scripts/verify.mjs` needs a running local server and a live Torob response.
+- GitHub Actions runs that live check every hour against a local server started in the job. It does not refresh prices on a schedule.
+- Torob can answer with a captcha HTML page. The server then returns the HTTP status and a short text snippet.
+- This repository has no LICENSE file.
 
 ## Check
 
 ```bash
-npm start
+npm test
+node src/index.js --http 8787
 node scripts/verify.mjs
 ```
+
+I ran `scripts/verify.mjs` against the local server after the live search above. Handshake, 16 tools, search, details, sellers, shop profile, and the bad-id check passed.
 
 Examples: [examples/sample-calls.md](examples/sample-calls.md).

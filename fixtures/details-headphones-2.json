@@ -1,0 +1,398 @@
+{
+  "random_key": "4b4c9094-aaa4-4ec8-b80a-435987ea4b5b",
+  "name1": "هدفون بی سیم اپل مدل ایرپاد پرو",
+  "name2": "Apple AirPods Pro Wireless Headphones",
+  "price": 33990000,
+  "min_price": 33990000,
+  "max_price": 47600000,
+  "price_text": "از ۳۳٫۹۹۰٫۰۰۰ تومان",
+  "price_text_mode": "active",
+  "availability": true,
+  "shop_text": "در ۵ فروشگاه",
+  "torob_category": 97,
+  "breadcrumbs": [
+    {
+      "id": 0,
+      "title": "ترب",
+      "url": "/",
+      "cat_id": 0,
+      "brand_id": null
+    },
+    {
+      "id": 175,
+      "title": "موبایل و کالای دیجیتال",
+      "url": "/browse/175/%D9%85%D9%88%D8%A8%D8%A7%DB%8C%D9%84-%D9%88-%DA%A9%D8%A7%D9%84%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84/",
+      "cat_id": 175,
+      "brand_id": null
+    },
+    {
+      "id": 97,
+      "title": "هدفون، هدست و هندزفری",
+      "url": "/browse/97/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D9%87%D8%AF%D8%B3%D8%AA-%D9%88-%D9%87%D9%86%D8%AF%D8%B2%D9%81%D8%B1%DB%8C-headphone-and-headset/",
+      "cat_id": 97,
+      "brand_id": null
+    },
+    {
+      "id": 97,
+      "title": "اپل (Apple)",
+      "url": "/browse/97/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D9%87%D8%AF%D8%B3%D8%AA-%D9%88-%D9%87%D9%86%D8%AF%D8%B2%D9%81%D8%B1%DB%8C-headphone-and-headset/b/14/apple-%D8%A7%D9%BE%D9%84/",
+      "cat_id": 97,
+      "brand_id": 14
+    }
+  ],
+  "web_client_absolute_url": "/p/4b4c9094-aaa4-4ec8-b80a-435987ea4b5b/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%DB%8C-%D8%B3%DB%8C%D9%85-%D8%A7%D9%BE%D9%84-%D9%85%D8%AF%D9%84-%D8%A7%DB%8C%D8%B1%D9%BE%D8%A7%D8%AF-%D9%BE%D8%B1%D9%88/",
+  "image_url": "https://image.torob.com/base/images/4o/S5/4oS5URVG2Q8y1nUb.jpg",
+  "key_specs": [
+    {
+      "header": "مشخصات کلیدی",
+      "items": [
+        {
+          "icon": "",
+          "key": "نسخه Bluetooth",
+          "value": [
+            "5"
+          ]
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "title": "اصالت کالا",
+      "items": [
+        {
+          "badges": [],
+          "discount_info": [],
+          "random_key": "42b48a86-7190-4f68-8830-d82cbd07ff06",
+          "name1": "هدفون بی سیم اپل مدل ایرپاد پرو",
+          "name1_max_lines": 3,
+          "name2": "Apple AirPods Pro Wireless Headphones",
+          "more_info_url": "https://api.torob.com/v4/base-product/details/?source=&discover_method=variant&_bt__experiment=&suid=&search_id=&cities=&province=&prk=42b48a86-7190-4f68-8830-d82cbd07ff06&pre_prk=4b4c9094-aaa4-4ec8-b80a-435987ea4b5b",
+          "web_client_absolute_url": "/p/42b48a86-7190-4f68-8830-d82cbd07ff06/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%DB%8C-%D8%B3%DB%8C%D9%85-%D8%A7%D9%BE%D9%84-%D9%85%D8%AF%D9%84-%D8%A7%DB%8C%D8%B1%D9%BE%D8%A7%D8%AF-%D9%BE%D8%B1%D9%88/",
+          "price": 298000,
+          "price_prefix": "cheapest",
+          "price_text": "از ۲۹۸٫۰۰۰ تومان",
+          "price_text_mode": "active",
+          "shop_text": "در ۱۸۶ فروشگاه",
+          "stock_status": "",
+          "delivery_city_name": null,
+          "delivery_city_flag": null,
+          "is_adv": false,
+          "similar_api": "https://api.torob.com/v4/base-product/similar-base-product/?source=&prk=42b48a86-7190-4f68-8830-d82cbd07ff06&limit=24",
+          "media_search": "https://api.torob.com/v4/base-product/search-by-image/?source=&prk=42b48a86-7190-4f68-8830-d82cbd07ff06&discover_method=search_image_base&prev_uid=&pre_prk=4b4c9094-aaa4-4ec8-b80a-435987ea4b5b",
+          "card_type": "default",
+          "estimated_sell": "",
+          "media_urls": [
+            {
+              "type": "image",
+              "url": "https://image.torob.com/base/images/ai/5H/ai5HcDWA8aD3EJXH.jpg"
+            }
+          ],
+          "image_url": "https://image.torob.com/base/images/ai/5H/ai5HcDWA8aD3EJXH.jpg",
+          "image_count": 1,
+          "direct_cta": null,
+          "has_nearby_shop": false,
+          "has_wiki": false,
+          "has_variant": true,
+          "is_authentic": false,
+          "selected": false,
+          "title": "سایر فروشندگان",
+          "slug_name": "هدفون-بی-سیم-اپل-مدل-ایرپاد-پرو",
+          "show_image": false,
+          "attributes": {
+            "pack": "united states",
+            "type": "بی سیم",
+            "model": "authentic-base-10551",
+            "usage": [
+              "عمومی"
+            ],
+            "battery": "200 mah",
+            "originality": "غیر اصل",
+            "stock_status": "new",
+            "wireless_range": "10 m",
+            "case_charge_time": "1.5 hours",
+            "water_resistance": "ipx 4",
+            "bluetooth_version": "5",
+            "noise_cancellation": "yes",
+            "headphone_charge_time": "1 hours"
+          }
+        },
+        {
+          "badges": [],
+          "discount_info": [],
+          "random_key": "4b4c9094-aaa4-4ec8-b80a-435987ea4b5b",
+          "name1": "هدفون بی سیم اپل مدل ایرپاد پرو",
+          "name1_max_lines": 3,
+          "name2": "Apple AirPods Pro Wireless Headphones",
+          "more_info_url": "https://api.torob.com/v4/base-product/details/?source=&discover_method=variant&_bt__experiment=&suid=&search_id=&cities=&province=&prk=4b4c9094-aaa4-4ec8-b80a-435987ea4b5b&pre_prk=4b4c9094-aaa4-4ec8-b80a-435987ea4b5b",
+          "web_client_absolute_url": "/p/4b4c9094-aaa4-4ec8-b80a-435987ea4b5b/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%DB%8C-%D8%B3%DB%8C%D9%85-%D8%A7%D9%BE%D9%84-%D9%85%D8%AF%D9%84-%D8%A7%DB%8C%D8%B1%D9%BE%D8%A7%D8%AF-%D9%BE%D8%B1%D9%88/",
+          "price": 33990000,
+          "price_prefix": "cheapest",
+          "price_text": "از ۳۳٫۹۹۰٫۰۰۰ تومان",
+          "price_text_mode": "active",
+          "shop_text": "در ۵ فروشگاه",
+          "stock_status": "",
+          "delivery_city_name": null,
+          "delivery_city_flag": null,
+          "is_adv": false,
+          "similar_api": "https://api.torob.com/v4/base-product/similar-base-product/?source=&prk=4b4c9094-aaa4-4ec8-b80a-435987ea4b5b&limit=24",
+          "media_search": "https://api.torob.com/v4/base-product/search-by-image/?source=&prk=4b4c9094-aaa4-4ec8-b80a-435987ea4b5b&discover_method=search_image_base&prev_uid=&pre_prk=4b4c9094-aaa4-4ec8-b80a-435987ea4b5b",
+          "card_type": "default",
+          "estimated_sell": "",
+          "media_urls": [
+            {
+              "type": "image",
+              "url": "https://api.torob.com/static/plp_badges/authenticity_badge.svg"
+            }
+          ],
+          "image_url": "https://api.torob.com/static/plp_badges/authenticity_badge.svg",
+          "image_count": 1,
+          "direct_cta": null,
+          "has_nearby_shop": false,
+          "has_wiki": true,
+          "has_variant": true,
+          "is_authentic": true,
+          "selected": true,
+          "title": "اصل",
+          "slug_name": "هدفون-بی-سیم-اپل-مدل-ایرپاد-پرو",
+          "show_image": true,
+          "attributes": {
+            "pack": "",
+            "type": "بی سیم",
+            "model": "authentic-base-10551",
+            "usage": [
+              "عمومی",
+              "ورزشی"
+            ],
+            "battery": "",
+            "originality": "اصل",
+            "stock_status": "new",
+            "wireless_range": "10 m",
+            "case_charge_time": "",
+            "water_resistance": "ipx 4",
+            "bluetooth_version": "5",
+            "noise_cancellation": "yes",
+            "headphone_charge_time": ""
+          }
+        }
+      ]
+    }
+  ],
+  "products_info": {
+    "count": 45,
+    "result": [
+      {
+        "shop_id": 47375,
+        "shop_name": "ماهرفون",
+        "shop_name2": "تهران",
+        "price": 33990000,
+        "availability": true,
+        "price_text_mode": "active",
+        "is_price_unreliable": false,
+        "score_info": {
+          "score": 5,
+          "score_text": "★۵ (۳ سال در ترب)",
+          "complaints_info": {
+            "summary": [
+              "حدود ۳۰۰ تا ۵۰۰ سفارش در ۹۰ روز اخیر فعالیت در ترب",
+              "کاربری در ترب پیگیری سفارش ثبت نکرده است."
+            ]
+          }
+        },
+        "shop_score": 5,
+        "guarantee_info": {
+          "status": "enabled"
+        },
+        "last_price_change_date": "۱۷ روز پیش",
+        "is_adv": false,
+        "name1": "هندزفری بی سیم اپل مدل AirPods Pro1 (با گارانتی شرکتی)"
+      },
+      {
+        "shop_id": 254527,
+        "shop_name": "پایتخت کمپانی",
+        "shop_name2": "شهریار",
+        "price": 42000000,
+        "availability": true,
+        "price_text_mode": "active",
+        "is_price_unreliable": false,
+        "score_info": {
+          "score": 5,
+          "score_text": "★۵ (۱ سال در ترب)",
+          "complaints_info": {
+            "summary": [
+              "حدود ۱۰۰ تا ۲۰۰ سفارش در ۹۰ روز اخیر فعالیت در ترب",
+              "کاربری در ترب پیگیری سفارش ثبت نکرده است."
+            ]
+          }
+        },
+        "shop_score": 5,
+        "guarantee_info": {
+          "status": "disabled"
+        },
+        "last_price_change_date": "۱ ماه و ۳ روز پیش",
+        "is_adv": false,
+        "name1": "هندزفری بی سیم مدل AirPods Pro1 مدل 2021"
+      },
+      {
+        "shop_id": 24,
+        "shop_name": "گوشی شاپ",
+        "shop_name2": "تهران",
+        "price": 43300000,
+        "availability": true,
+        "price_text_mode": "active",
+        "is_price_unreliable": false,
+        "score_info": {
+          "score": 1,
+          "score_text": "★۱ (۷ سال در ترب)",
+          "complaints_info": {
+            "summary": [
+              "حدود ۷۰۰۰ تا ۸۰۰۰ سفارش در ۹۰ روز اخیر فعالیت در ترب",
+              "۵۷۹ کاربر از طریق ترب سفارش خود را پیگیری کرده اند."
+            ]
+          }
+        },
+        "shop_score": 5,
+        "guarantee_info": {
+          "status": "disabled"
+        },
+        "last_price_change_date": "دیروز",
+        "is_adv": false,
+        "name1": "هندزفری بی سیم اپل مدل AirPods Pro ا Apple AirPods Pro Bluetooth Earbuds"
+      },
+      {
+        "shop_id": 206983,
+        "shop_name": "کاورشاپ237",
+        "shop_name2": "تهران",
+        "price": 46000000,
+        "availability": true,
+        "price_text_mode": "active",
+        "is_price_unreliable": false,
+        "score_info": {
+          "score": 4.8,
+          "score_text": "★۴.۸ (۱ سال در ترب)",
+          "complaints_info": {
+            "summary": [
+              "حدود ۲۰۰ تا ۳۰۰ سفارش در ۹۰ روز اخیر فعالیت در ترب",
+              "۲ کاربر از طریق ترب سفارش خود را پیگیری کرده اند."
+            ]
+          }
+        },
+        "shop_score": 5,
+        "guarantee_info": {
+          "status": "disabled"
+        },
+        "last_price_change_date": "۲ ماه و ۵ روز پیش",
+        "is_adv": false,
+        "name1": "هندزفری بی‌ سیم اپل مدل AirPods Pro"
+      },
+      {
+        "shop_id": 519476,
+        "shop_name": "پایتخت کمپانی استور",
+        "shop_name2": "شهریار",
+        "price": 47600000,
+        "availability": true,
+        "price_text_mode": "active",
+        "is_price_unreliable": false,
+        "score_info": {
+          "score": 5,
+          "score_text": "★۵ (۲ ماه در ترب)",
+          "complaints_info": {
+            "summary": [
+              "حدود ۱۰۰ تا ۲۰۰ سفارش در ۶۰ روز اخیر فعالیت در ترب",
+              "کاربری در ترب پیگیری سفارش ثبت نکرده است."
+            ]
+          }
+        },
+        "shop_score": 5,
+        "guarantee_info": {
+          "status": "disabled"
+        },
+        "last_price_change_date": "۱ ماه و ۸ روز پیش",
+        "is_adv": false,
+        "name1": "هندزفری بی سیم مدل AirPods Pro1 مدل 2021"
+      },
+      {
+        "shop_id": 8370,
+        "shop_name": "رهام تل",
+        "shop_name2": "اصفهان",
+        "price": 0,
+        "availability": false,
+        "price_text_mode": "disabled",
+        "is_price_unreliable": false,
+        "score_info": {
+          "score": 5,
+          "score_text": "★۵ (۵ سال در ترب)",
+          "complaints_info": {
+            "summary": [
+              "حدود ۵۰ تا ۱۰۰ سفارش در ۹۰ روز اخیر فعالیت در ترب",
+              "کاربری در ترب پیگیری سفارش ثبت نکرده است."
+            ]
+          }
+        },
+        "shop_score": 5,
+        "guarantee_info": {
+          "status": "enabled"
+        },
+        "last_price_change_date": null,
+        "is_adv": false,
+        "name1": "هدفون بی‌سیم اپل Apple AirPods Pro مدل 2021 با کیس شارژ بی‌سیم"
+      },
+      {
+        "shop_id": 244237,
+        "shop_name": "یوشی",
+        "shop_name2": "تهران",
+        "price": 0,
+        "availability": false,
+        "price_text_mode": "disabled",
+        "is_price_unreliable": false,
+        "score_info": {
+          "score": 5,
+          "score_text": "★۵ (۱ سال در ترب)",
+          "complaints_info": {
+            "summary": [
+              "حدود ۳۰ تا ۵۰ سفارش در ۹۰ روز اخیر فعالیت در ترب",
+              "کاربری در ترب پیگیری سفارش ثبت نکرده است."
+            ]
+          }
+        },
+        "shop_score": 5,
+        "guarantee_info": {
+          "status": "disabled"
+        },
+        "last_price_change_date": null,
+        "is_adv": false,
+        "name1": "ایرپاد اپل مدل AirPods Pro 2021 با کیس MagSafe"
+      },
+      {
+        "shop_id": 6214,
+        "shop_name": "آی سورس",
+        "shop_name2": "شیراز",
+        "price": 0,
+        "availability": false,
+        "price_text_mode": "disabled",
+        "is_price_unreliable": false,
+        "score_info": {
+          "score": 5,
+          "score_text": "★۵ (۶ سال در ترب)",
+          "complaints_info": {
+            "summary": [
+              "حدود ۵۰۰ تا ۱۰۰۰ سفارش در ۹۰ روز اخیر فعالیت در ترب",
+              "کاربری در ترب پیگیری سفارش ثبت نکرده است."
+            ]
+          }
+        },
+        "shop_score": 5,
+        "guarantee_info": {
+          "status": "enabled"
+        },
+        "last_price_change_date": null,
+        "is_adv": false,
+        "name1": "هندزفری بلوتوثی اپل AirPods Pro"
+      }
+    ]
+  },
+  "products_in_store_info": {
+    "count": 0,
+    "result": []
+  }
+}

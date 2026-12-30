@@ -1,0 +1,423 @@
+{
+  "random_key": "6134fe32-c6a2-4adc-82ff-c20f201a229f",
+  "name1": "هدفون بی سیم شیائومی کیو سی وای مدل T13 Pro",
+  "name2": "Xiaomi QCY T13 Pro Wireless Headphone",
+  "price": 2990000,
+  "min_price": 2990000,
+  "max_price": 5980000,
+  "price_text": "از ۲٫۹۹۰٫۰۰۰ تومان",
+  "price_text_mode": "active",
+  "availability": true,
+  "shop_text": "در ۶۹ فروشگاه",
+  "torob_category": 97,
+  "breadcrumbs": [
+    {
+      "id": 0,
+      "title": "ترب",
+      "url": "/",
+      "cat_id": 0,
+      "brand_id": null
+    },
+    {
+      "id": 175,
+      "title": "موبایل و کالای دیجیتال",
+      "url": "/browse/175/%D9%85%D9%88%D8%A8%D8%A7%DB%8C%D9%84-%D9%88-%DA%A9%D8%A7%D9%84%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84/",
+      "cat_id": 175,
+      "brand_id": null
+    },
+    {
+      "id": 97,
+      "title": "هدفون، هدست و هندزفری",
+      "url": "/browse/97/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D9%87%D8%AF%D8%B3%D8%AA-%D9%88-%D9%87%D9%86%D8%AF%D8%B2%D9%81%D8%B1%DB%8C-headphone-and-headset/",
+      "cat_id": 97,
+      "brand_id": null
+    },
+    {
+      "id": 97,
+      "title": "شیائومی (Xiaomi)",
+      "url": "/browse/97/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D9%87%D8%AF%D8%B3%D8%AA-%D9%88-%D9%87%D9%86%D8%AF%D8%B2%D9%81%D8%B1%DB%8C-headphone-and-headset/b/102/xiaomi-%D8%B4%DB%8C%D8%A7%DB%8C%D9%88%D9%85%DB%8C/",
+      "cat_id": 97,
+      "brand_id": 102
+    }
+  ],
+  "web_client_absolute_url": "/p/6134fe32-c6a2-4adc-82ff-c20f201a229f/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%DB%8C-%D8%B3%DB%8C%D9%85-%D8%B4%DB%8C%D8%A7%DB%8C%D9%88%D9%85%DB%8C-%DA%A9%DB%8C%D9%88-%D8%B3%DB%8C-%D9%88%D8%A7%DB%8C-%D9%85%D8%AF%D9%84-t13-pro/",
+  "image_url": "https://image.torob.com/base/images/Su/DL/SuDLihdpkTdvsdUd.jpg",
+  "key_specs": [
+    {
+      "header": "مشخصات کلیدی",
+      "items": [
+        {
+          "icon": "",
+          "key": "نسخه Bluetooth",
+          "value": [
+            "5.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "title": "اصالت کالا",
+      "items": [
+        {
+          "badges": [],
+          "discount_info": [],
+          "random_key": "6134fe32-c6a2-4adc-82ff-c20f201a229f",
+          "name1": "هدفون بی سیم شیائومی کیو سی وای مدل T13 Pro",
+          "name1_max_lines": 3,
+          "name2": "Xiaomi QCY T13 Pro Wireless Headphone",
+          "more_info_url": "https://api.torob.com/v4/base-product/details/?source=&discover_method=variant&_bt__experiment=&suid=&search_id=&cities=&province=&prk=6134fe32-c6a2-4adc-82ff-c20f201a229f&pre_prk=6134fe32-c6a2-4adc-82ff-c20f201a229f",
+          "web_client_absolute_url": "/p/6134fe32-c6a2-4adc-82ff-c20f201a229f/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%DB%8C-%D8%B3%DB%8C%D9%85-%D8%B4%DB%8C%D8%A7%DB%8C%D9%88%D9%85%DB%8C-%DA%A9%DB%8C%D9%88-%D8%B3%DB%8C-%D9%88%D8%A7%DB%8C-%D9%85%D8%AF%D9%84-t13-pro/",
+          "price": 2990000,
+          "price_prefix": "cheapest",
+          "price_text": "از ۲٫۹۹۰٫۰۰۰ تومان",
+          "price_text_mode": "active",
+          "shop_text": "در ۶۹ فروشگاه",
+          "stock_status": "",
+          "delivery_city_name": null,
+          "delivery_city_flag": null,
+          "is_adv": false,
+          "similar_api": "https://api.torob.com/v4/base-product/similar-base-product/?source=&prk=6134fe32-c6a2-4adc-82ff-c20f201a229f&limit=24",
+          "media_search": "https://api.torob.com/v4/base-product/search-by-image/?source=&prk=6134fe32-c6a2-4adc-82ff-c20f201a229f&discover_method=search_image_base&prev_uid=&pre_prk=6134fe32-c6a2-4adc-82ff-c20f201a229f",
+          "card_type": "default",
+          "estimated_sell": "",
+          "media_urls": [
+            {
+              "type": "image",
+              "url": "https://image.torob.com/base/images/Su/DL/SuDLihdpkTdvsdUd.jpg"
+            },
+            {
+              "type": "image",
+              "url": "https://image.torob.com/base/images/--/x1/--x1NTEtbKOnCxN4.webp"
+            },
+            {
+              "type": "image",
+              "url": "https://image.torob.com/base/images/da/w1/daw1UHwDjkX-B01F.webp"
+            },
+            {
+              "type": "image",
+              "url": "https://image.torob.com/base/images/j4/7X/j47XLTlL9XxVKLDk.webp"
+            },
+            {
+              "type": "image",
+              "url": "https://image.torob.com/base/images/nF/d3/nFd34UlacSq74Q6_.webp"
+            },
+            {
+              "type": "image",
+              "url": "https://image.torob.com/base/images/KM/O4/KMO4sSnlHZGRJpk6.webp"
+            },
+            {
+              "type": "image",
+              "url": "https://image.torob.com/base/images/Lx/FO/LxFOmjKti0V0FH2Y.webp"
+            }
+          ],
+          "image_url": "https://image.torob.com/base/images/Su/DL/SuDLihdpkTdvsdUd.jpg",
+          "image_count": 7,
+          "direct_cta": null,
+          "has_nearby_shop": false,
+          "has_wiki": false,
+          "has_variant": true,
+          "is_authentic": false,
+          "selected": true,
+          "title": "سایر فروشندگان",
+          "slug_name": "هدفون-بی-سیم-شیایومی-کیو-سی-وای-مدل-t13-pro",
+          "show_image": false,
+          "attributes": {
+            "pack": "",
+            "type": "بی سیم",
+            "model": "authentic-base-10790",
+            "usage": [
+              "عمومی"
+            ],
+            "battery": "40 mah",
+            "originality": "غیر اصل",
+            "stock_status": "new",
+            "wireless_range": "10 m",
+            "case_charge_time": "2 hours",
+            "water_resistance": "ipx 4",
+            "bluetooth_version": "5.3",
+            "noise_cancellation": "yes",
+            "headphone_charge_time": "1 hours"
+          }
+        },
+        {
+          "badges": [],
+          "discount_info": [],
+          "random_key": "32d77205-bcb5-4991-8eff-d16f860fbb05",
+          "name1": "هدفون بی سیم شیائومی کیو سی وای مدل T13 Pro",
+          "name1_max_lines": 3,
+          "name2": "Xiaomi QCY T13 Pro Wireless Headphone",
+          "more_info_url": "https://api.torob.com/v4/base-product/details/?source=&discover_method=variant&_bt__experiment=&suid=&search_id=&cities=&province=&prk=32d77205-bcb5-4991-8eff-d16f860fbb05&pre_prk=6134fe32-c6a2-4adc-82ff-c20f201a229f",
+          "web_client_absolute_url": "/p/32d77205-bcb5-4991-8eff-d16f860fbb05/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%DB%8C-%D8%B3%DB%8C%D9%85-%D8%B4%DB%8C%D8%A7%DB%8C%D9%88%D9%85%DB%8C-%DA%A9%DB%8C%D9%88-%D8%B3%DB%8C-%D9%88%D8%A7%DB%8C-%D9%85%D8%AF%D9%84-t13-pro/",
+          "price": 5166000,
+          "price_prefix": "cheapest",
+          "price_text": "از ۵٫۱۶۶٫۰۰۰ تومان",
+          "price_text_mode": "active",
+          "shop_text": "در ۲۸ فروشگاه",
+          "stock_status": "",
+          "delivery_city_name": null,
+          "delivery_city_flag": null,
+          "is_adv": false,
+          "similar_api": "https://api.torob.com/v4/base-product/similar-base-product/?source=&prk=32d77205-bcb5-4991-8eff-d16f860fbb05&limit=24",
+          "media_search": "https://api.torob.com/v4/base-product/search-by-image/?source=&prk=32d77205-bcb5-4991-8eff-d16f860fbb05&discover_method=search_image_base&prev_uid=&pre_prk=6134fe32-c6a2-4adc-82ff-c20f201a229f",
+          "card_type": "default",
+          "estimated_sell": "",
+          "media_urls": [
+            {
+              "type": "image",
+              "url": "https://api.torob.com/static/plp_badges/authenticity_badge.svg"
+            }
+          ],
+          "image_url": "https://api.torob.com/static/plp_badges/authenticity_badge.svg",
+          "image_count": 1,
+          "direct_cta": null,
+          "has_nearby_shop": false,
+          "has_wiki": false,
+          "has_variant": true,
+          "is_authentic": true,
+          "selected": false,
+          "title": "اصل",
+          "slug_name": "هدفون-بی-سیم-شیایومی-کیو-سی-وای-مدل-t13-pro",
+          "show_image": true,
+          "attributes": {
+            "pack": "global",
+            "type": "بی سیم",
+            "model": "authentic-base-10790",
+            "usage": [
+              "عمومی",
+              "گیمینگ",
+              "ورزشی"
+            ],
+            "battery": "40 mah",
+            "originality": "اصل",
+            "stock_status": "new",
+            "wireless_range": "10 m",
+            "case_charge_time": "",
+            "water_resistance": "ipx 4",
+            "bluetooth_version": "5.1",
+            "noise_cancellation": "yes",
+            "headphone_charge_time": "5 hours"
+          }
+        }
+      ]
+    }
+  ],
+  "products_info": {
+    "count": 96,
+    "result": [
+      {
+        "shop_id": 19968,
+        "shop_name": "اکسسوری استور",
+        "shop_name2": "قزوین",
+        "price": 3490000,
+        "availability": true,
+        "price_text_mode": "active",
+        "is_price_unreliable": false,
+        "score_info": {
+          "score": 4.9,
+          "score_text": "★۴.۹ (۴ سال در ترب)",
+          "complaints_info": {
+            "summary": [
+              "حدود ۳۰۰ تا ۵۰۰ سفارش در ۹۰ روز اخیر فعالیت در ترب",
+              "۴ کاربر از طریق ترب سفارش خود را پیگیری کرده اند."
+            ]
+          }
+        },
+        "shop_score": 5,
+        "guarantee_info": {
+          "status": "disabled"
+        },
+        "last_price_change_date": "۲ روز پیش",
+        "is_adv": true,
+        "name1": "هدفون بلوتوثی برند کیو سی وای مدل T13 ANC2 با نویز کنسلینگ فعال (ANC) - مشکی"
+      },
+      {
+        "shop_id": 500390,
+        "shop_name": "1983مارکت",
+        "shop_name2": "کرمانشاه",
+        "price": 2990000,
+        "availability": true,
+        "price_text_mode": "active",
+        "is_price_unreliable": false,
+        "score_info": {
+          "score": 5,
+          "score_text": "★۵ (۳ ماه در ترب)",
+          "complaints_info": {
+            "summary": [
+              "حدود ۳۰ تا ۵۰ سفارش در ۹۰ روز اخیر فعالیت در ترب",
+              "کاربری در ترب پیگیری سفارش ثبت نکرده است."
+            ]
+          }
+        },
+        "shop_score": 5,
+        "guarantee_info": {
+          "status": "disabled"
+        },
+        "last_price_change_date": "۷ روز پیش",
+        "is_adv": false,
+        "name1": "هندزفری بلوتوثی کیو سی وای مدل های کپی QCY T13 Pro"
+      },
+      {
+        "shop_id": 257655,
+        "shop_name": "دکان رو",
+        "shop_name2": "تهران",
+        "price": 3440000,
+        "availability": true,
+        "price_text_mode": "active",
+        "is_price_unreliable": false,
+        "score_info": {
+          "score": 5,
+          "score_text": "★۵ (۵ ماه در ترب)",
+          "complaints_info": {
+            "summary": [
+              "حدود ۲۰ تا ۳۰ سفارش در ۹۰ روز اخیر فعالیت در ترب",
+              "کاربری در ترب پیگیری سفارش ثبت نکرده است."
+            ]
+          }
+        },
+        "shop_score": 5,
+        "guarantee_info": {
+          "status": "disabled"
+        },
+        "last_price_change_date": "۳ روز پیش",
+        "is_adv": false,
+        "name1": "هدفون بلوتوثی تو گوشی کیو سی وای مدل T13 Pro"
+      },
+      {
+        "shop_id": 194405,
+        "shop_name": "تک سنتر استور",
+        "shop_name2": "تهران",
+        "price": 3470000,
+        "availability": true,
+        "price_text_mode": "active",
+        "is_price_unreliable": false,
+        "score_info": {
+          "score": 5,
+          "score_text": "★۵ (۱ سال در ترب)",
+          "complaints_info": {
+            "summary": [
+              "حدود ۵۰ تا ۱۰۰ سفارش در ۹۰ روز اخیر فعالیت در ترب",
+              "کاربری در ترب پیگیری سفارش ثبت نکرده است."
+            ]
+          }
+        },
+        "shop_score": 5,
+        "guarantee_info": {
+          "status": "enabled"
+        },
+        "last_price_change_date": "۲ روز پیش",
+        "is_adv": false,
+        "name1": "هندزفری کیو سی وای مدل QCY T13 PRO"
+      },
+      {
+        "shop_id": 19968,
+        "shop_name": "اکسسوری استور",
+        "shop_name2": "قزوین",
+        "price": 3490000,
+        "availability": true,
+        "price_text_mode": "active",
+        "is_price_unreliable": false,
+        "score_info": {
+          "score": 4.9,
+          "score_text": "★۴.۹ (۴ سال در ترب)",
+          "complaints_info": {
+            "summary": [
+              "حدود ۳۰۰ تا ۵۰۰ سفارش در ۹۰ روز اخیر فعالیت در ترب",
+              "۴ کاربر از طریق ترب سفارش خود را پیگیری کرده اند."
+            ]
+          }
+        },
+        "shop_score": 5,
+        "guarantee_info": {
+          "status": "disabled"
+        },
+        "last_price_change_date": "۲ روز پیش",
+        "is_adv": false,
+        "name1": "هدفون بلوتوثی برند کیو سی وای مدل T13 ANC2 با نویز کنسلینگ فعال (ANC) - مشکی"
+      },
+      {
+        "shop_id": 62269,
+        "shop_name": "پی فا",
+        "shop_name2": "ری",
+        "price": 3550000,
+        "availability": true,
+        "price_text_mode": "active",
+        "is_price_unreliable": false,
+        "score_info": {
+          "score": 5,
+          "score_text": "★۵ (۱ سال در ترب)",
+          "complaints_info": {
+            "summary": [
+              "حدود ۵ تا ۱۰ سفارش در ۹۰ روز اخیر فعالیت در ترب",
+              "کاربری در ترب پیگیری سفارش ثبت نکرده است."
+            ]
+          }
+        },
+        "shop_score": 5,
+        "guarantee_info": {
+          "status": "disabled"
+        },
+        "last_price_change_date": "۱۶ ساعت پیش",
+        "is_adv": false,
+        "name1": "هدفون بلوتوثی تو گوشی کیو سی وای مدل T13 Pro"
+      },
+      {
+        "shop_id": 74328,
+        "shop_name": "آوانید",
+        "shop_name2": "تهران، فروشگاه آوانید",
+        "price": 3649000,
+        "availability": true,
+        "price_text_mode": "active",
+        "is_price_unreliable": false,
+        "score_info": {
+          "score": 4.8,
+          "score_text": "★۴.۸ (۳ سال در ترب)",
+          "complaints_info": {
+            "summary": [
+              "حدود ۵۰۰ تا ۱۰۰۰ سفارش در ۹۰ روز اخیر فعالیت در ترب",
+              "۴ کاربر از طریق ترب سفارش خود را پیگیری کرده اند."
+            ]
+          }
+        },
+        "shop_score": 5,
+        "guarantee_info": {
+          "status": "disabled"
+        },
+        "last_price_change_date": "۲ روز پیش",
+        "is_adv": false,
+        "name1": "هندزفری بلوتوثی کیو سی وای مدل T13 Pro"
+      },
+      {
+        "shop_id": 8114,
+        "shop_name": "گوشی پلازا",
+        "shop_name2": "تهران",
+        "price": 3650000,
+        "availability": true,
+        "price_text_mode": "active",
+        "is_price_unreliable": false,
+        "score_info": {
+          "score": 5,
+          "score_text": "★۵ (۵ سال در ترب)",
+          "complaints_info": {
+            "summary": [
+              "حدود ۲۰۰ تا ۳۰۰ سفارش در ۹۰ روز اخیر فعالیت در ترب",
+              "۱ کاربر از طریق ترب سفارش خود را پیگیری کرده اند."
+            ]
+          }
+        },
+        "shop_score": 5,
+        "guarantee_info": {
+          "status": "disabled"
+        },
+        "last_price_change_date": "۹ روز پیش",
+        "is_adv": false,
+        "name1": "هندزفری بلوتوثی کیو سی وای مدل QCY T13 Pro"
+      }
+    ]
+  },
+  "products_in_store_info": {
+    "count": 0,
+    "result": []
+  }
+}

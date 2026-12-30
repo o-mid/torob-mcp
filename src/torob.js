@@ -1,11 +1,23 @@
 const API = "https://api.torob.com";
+const API_HOST = "api.torob.com";
 const SITE = "https://torob.com";
-const UA = "torob-mcp/0.1 (+read-only price comparison)";
+const UA = "torob-mcp/0.2.0 (+read-only price comparison)";
 
 const cache = new Map();
 const CACHE_MS = 3 * 60 * 1000;
+const MAX_CACHE_ENTRIES = 200;
+function timeoutMs() {
+  return Number(process.env.TOROB_TIMEOUT_MS) || 10_000;
+}
+const MAX_RESPONSE_BYTES = 2_000_000;
+const MAX_QUERY_CHARS = 200;
 let lastCall = 0;
-const GAP_MS = 400;
+const GAP_MS = process.env.TOROB_GAP_MS == null ? 400 : Number(process.env.TOROB_GAP_MS);
+
+export function clearCache() {
+  cache.clear();
+  lastCall = 0;
+}
 
 function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms));
@@ -56,13 +68,56 @@ function cacheGet(key) {
   return hit.value;
 }
 
-export async function torobGet(path, params = {}) {
+function cacheSet(key, value) {
+  if (cache.size >= MAX_CACHE_ENTRIES) {
+    const oldest = cache.keys().next().value;
+    cache.delete(oldest);
+  }
+  cache.set(key, { exp: Date.now() + CACHE_MS, value });
+}
+
+function torobUrl(path, params = {}) {
+  if (typeof path !== "string" || !path) {
+    throw new Error("Torob path is required");
+  }
+  if (/^https?:/i.test(path)) {
+    let parsed;
+    try {
+      parsed = new URL(path);
+    } catch {
+      throw new Error("Torob requests must stay on https://api.torob.com");
+    }
+    if (parsed.protocol !== "https:" || parsed.hostname !== API_HOST) {
+      throw new Error("Torob requests must stay on https://api.torob.com");
+    }
+    return parsed.toString();
+  }
+  if (!path.startsWith("/")) {
+    throw new Error("Torob requests must stay on https://api.torob.com");
+  }
   const q = new URLSearchParams();
   for (const [k, v] of Object.entries(params)) {
     if (v === undefined || v === null || v === "") continue;
     q.set(k, String(v));
   }
-  const url = path.startsWith("http") ? path : `${API}${path}${q.toString() ? `?${q}` : ""}`;
+  return `${API}${path}${q.toString() ? `?${q}` : ""}`;
+}
+
+async function readBody(res) {
+  const buf = Buffer.from(await res.arrayBuffer());
+  if (buf.length > MAX_RESPONSE_BYTES) {
+    throw new Error(`Torob response exceeded ${MAX_RESPONSE_BYTES} bytes`);
+  }
+  return buf.toString("utf8");
+}
+
+function snippet(body) {
+  const text = String(body ?? "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  return text.slice(0, 180);
+}
+
+export async function torobGet(path, params = {}) {
+  const url = torobUrl(path, params);
   const cached = cacheGet(url);
   if (cached) return cached;
 
@@ -72,20 +127,43 @@ export async function torobGet(path, params = {}) {
   let lastErr;
   for (let attempt = 0; attempt < 3; attempt++) {
     lastCall = Date.now();
-    const res = await fetch(url, {
-      headers: { accept: "application/json", "user-agent": UA },
-    });
+    let res;
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs());
+    try {
+      res = await fetch(url, {
+        headers: { accept: "application/json", "user-agent": UA },
+        redirect: "manual",
+        signal: controller.signal,
+      });
+    } catch (err) {
+      const name = err instanceof Error ? err.name : "";
+      if (name === "TimeoutError" || name === "AbortError") {
+        throw new Error(`Torob request timed out after ${timeoutMs()} ms`);
+      }
+      throw err;
+    } finally {
+      clearTimeout(timer);
+    }
+    if (res.status >= 300 && res.status < 400) {
+      throw new Error("Torob redirected away from the API host");
+    }
     if (res.status === 429 || res.status >= 500) {
       lastErr = new Error(`Torob returned HTTP ${res.status}`);
       await sleep(800 * 2 ** attempt);
       continue;
     }
+    const body = await readBody(res);
     if (!res.ok) {
-      const body = await res.text();
-      throw new Error(`Torob HTTP ${res.status}: ${body.slice(0, 180)}`);
+      throw new Error(`Torob HTTP ${res.status}: ${snippet(body)}`);
     }
-    const json = await res.json();
-    cache.set(url, { exp: Date.now() + CACHE_MS, value: json });
+    let json;
+    try {
+      json = JSON.parse(body);
+    } catch {
+      throw new Error("Torob returned non-JSON");
+    }
+    cacheSet(url, json);
     return json;
   }
   throw lastErr ?? new Error("Torob request failed");
@@ -108,10 +186,14 @@ export function sortParam(sort) {
 }
 
 export async function searchProducts(opts) {
+  const query = opts.query == null || opts.query === "" ? undefined : requireQuery(opts.query);
+  if (!query && opts.category_id == null) {
+    throw new Error("query or category_id is required");
+  }
   const limit = clamp(opts.limit, 10, 1, 24);
   const page = clamp(opts.page, 1, 1, 50);
   const params = {
-    q: opts.query,
+    q: query,
     category: opts.category_id,
     brand: opts.brand_id,
     page: page - 1,
@@ -148,7 +230,7 @@ export async function searchProducts(opts) {
     spellcheck: data.spellcheck?.is_spellchecked
       ? { from: data.spellcheck.initial_query, to: data.spellcheck.corrected_query }
       : null,
-    ...(opts.query ? matchQuery(opts.query, items) : { low_confidence: false, unmatched_terms: [] }),
+    ...(query ? matchQuery(query, items) : { low_confidence: false, unmatched_terms: [] }),
   };
 }
 
@@ -162,9 +244,21 @@ function num(v) {
 }
 
 export function clamp(value, fallback, min, max) {
+  if (value == null || value === "") return fallback;
   const n = Number(value);
   if (!Number.isFinite(n)) return fallback;
   return Math.min(max, Math.max(min, Math.trunc(n)));
+}
+
+export function requireQuery(query) {
+  if (typeof query !== "string" || !query.trim()) {
+    throw new Error("query is required");
+  }
+  const trimmed = query.trim();
+  if (trimmed.length > MAX_QUERY_CHARS) {
+    throw new Error(`query must be at most ${MAX_QUERY_CHARS} characters`);
+  }
+  return trimmed;
 }
 
 export async function productDetails(id) {
@@ -173,7 +267,7 @@ export async function productDetails(id) {
 }
 
 export function assertId(id) {
-  if (typeof id !== "string" || !/^[0-9a-f-]{16,}$/i.test(id)) {
+  if (typeof id !== "string" || !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)) {
     throw new Error("Product id must be a Torob random_key (UUID), from search or browse.");
   }
 }
