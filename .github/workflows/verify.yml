@@ -13,6 +13,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Start local server
+        run: node src/index.js --http 8787 &
+      - name: Wait for health
+        run: |
+          for i in 1 2 3 4 5 6 7 8 9 10; do
+            if curl -fsS http://127.0.0.1:8787/health >/dev/null; then
+              exit 0
+            fi
+            sleep 0.5
+          done
+          echo "local server did not become healthy"
+          exit 1
       - run: node scripts/verify.mjs
-        env:
-          TOROB_MCP_URL: https://torob-mcp-production.up.railway.app/mcp

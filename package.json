@@ -10,6 +10,7 @@
   "scripts": {
     "start": "node src/index.js --http",
     "start:http": "node src/index.js --http",
+    "test": "TOROB_GAP_MS=0 node --test test/*.test.js",
     "verify": "node scripts/verify.mjs"
   },
   "engines": {

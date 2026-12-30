@@ -6,6 +6,7 @@ import {
   keySpecs,
   productDetails,
   productUrl,
+  requireQuery,
   searchProducts,
   sellerRow,
   shopCount,
@@ -36,7 +37,7 @@ export const tools = [
     inputSchema: {
       type: "object",
       properties: {
-        query: { type: "string" },
+        query: { type: "string", description: "Required unless category_id is set. Max 200 characters." },
         category_id: { type: "number" },
         brand_id: { type: "number", description: "From product_details brand.id. Pair it with category_id." },
         sort: {
@@ -244,9 +245,17 @@ function fail(message) {
   return { content: [{ type: "text", text: message }], isError: true };
 }
 
+function asArgs(args) {
+  if (args == null) return {};
+  if (typeof args !== "object" || Array.isArray(args)) {
+    throw new Error("Tool arguments must be an object");
+  }
+  return args;
+}
+
 export async function callTool(name, args = {}) {
   try {
-    const data = await dispatch(name, args);
+    const data = await dispatch(name, asArgs(args));
     return ok(data);
   } catch (err) {
     return fail(err instanceof Error ? err.message : String(err));
@@ -258,6 +267,9 @@ async function dispatch(name, args) {
     case "torob_suggest":
       return suggest(args);
     case "search_torob":
+      if ((args.query == null || args.query === "") && args.category_id == null) {
+        throw new Error("query or category_id is required");
+      }
       return searchProducts(args);
     case "browse_category":
       if (args.category_id == null) throw new Error("category_id is required");
@@ -294,9 +306,9 @@ async function dispatch(name, args) {
 }
 
 async function suggest(args) {
-  if (!args.query) throw new Error("query is required");
+  const query = requireQuery(args.query);
   const limit = clamp(args.limit, 10, 1, 20);
-  const rows = await torobGet("/suggestion2/", { q: args.query });
+  const rows = await torobGet("/suggestion2/", { q: query });
   const list = Array.isArray(rows) ? rows : [];
   return {
     keywords: list
@@ -307,10 +319,10 @@ async function suggest(args) {
 }
 
 async function filters(args) {
-  if (!args.query) throw new Error("query is required");
-  const data = await searchProducts({ query: args.query, limit: 1, only_marketable: false });
+  const query = requireQuery(args.query);
+  const data = await searchProducts({ query, limit: 1, only_marketable: false });
   return {
-    query: args.query,
+    query,
     categories: data.categories,
     parent_categories: data.parent_categories,
     price_min_toman: data.price_min_toman,
@@ -515,8 +527,10 @@ async function urlOf(args) {
 }
 
 async function batch(args) {
-  const ids = [...new Set(args.ids ?? [])].slice(0, 10);
+  if (!Array.isArray(args.ids)) throw new Error("ids is required");
+  const ids = [...new Set(args.ids)];
   if (!ids.length) throw new Error("ids is required");
+  if (ids.length > 10) throw new Error("Pass at most 10 product ids");
   const items = [];
   const missing = [];
   for (const id of ids) {
@@ -571,7 +585,7 @@ async function compare(args) {
 }
 
 async function bestValue(args) {
-  if (!args.query) throw new Error("query is required");
+  const query = requireQuery(args.query);
   const budget = Number(args.budget_toman);
   if (!Number.isFinite(budget) || budget <= 0) throw new Error("budget_toman must be a positive number of Toman");
   const pages = clamp(args.pages, 1, 1, 3);
@@ -579,7 +593,7 @@ async function bestValue(args) {
   const pool = [];
   for (let page = 1; page <= pages; page++) {
     const data = await searchProducts({
-      query: args.query,
+      query,
       category_id: args.category_id,
       sort: "cheapest",
       page,
@@ -599,7 +613,7 @@ async function bestValue(args) {
   });
   unique.sort((a, b) => (b.shop_count ?? 0) - (a.shop_count ?? 0) || a.price_toman - b.price_toman);
   return {
-    query: args.query,
+    query,
     budget_toman: budget,
     picks: unique.slice(0, limit),
     scanned: unique.length,

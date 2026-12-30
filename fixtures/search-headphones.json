@@ -1,0 +1,153 @@
+{
+  "results": [
+    {
+      "random_key": "6134fe32-c6a2-4adc-82ff-c20f201a229f",
+      "name1": "هدفون بی سیم شیائومی کیو سی وای مدل T13 Pro",
+      "name2": "Xiaomi QCY T13 Pro Wireless Headphone",
+      "price": 2990000,
+      "price_text": "از ۲٫۹۹۰٫۰۰۰ تومان",
+      "price_text_mode": "active",
+      "shop_text": "در ۶۹ فروشگاه",
+      "web_client_absolute_url": "/p/6134fe32-c6a2-4adc-82ff-c20f201a229f/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%DB%8C-%D8%B3%DB%8C%D9%85-%D8%B4%DB%8C%D8%A7%DB%8C%D9%88%D9%85%DB%8C-%DA%A9%DB%8C%D9%88-%D8%B3%DB%8C-%D9%88%D8%A7%DB%8C-%D9%85%D8%AF%D9%84-t13-pro/",
+      "image_url": "https://image.torob.com/base/images/Su/DL/SuDLihdpkTdvsdUd.jpg",
+      "is_adv": true
+    },
+    {
+      "random_key": "4b4c9094-aaa4-4ec8-b80a-435987ea4b5b",
+      "name1": "هدفون بی سیم اپل مدل ایرپاد پرو",
+      "name2": "Apple AirPods Pro Wireless Headphones",
+      "price": 33990000,
+      "price_text": "از ۳۳٫۹۹۰٫۰۰۰ تومان",
+      "price_text_mode": "active",
+      "shop_text": "در ۵ فروشگاه",
+      "web_client_absolute_url": "/p/4b4c9094-aaa4-4ec8-b80a-435987ea4b5b/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%DB%8C-%D8%B3%DB%8C%D9%85-%D8%A7%D9%BE%D9%84-%D9%85%D8%AF%D9%84-%D8%A7%DB%8C%D8%B1%D9%BE%D8%A7%D8%AF-%D9%BE%D8%B1%D9%88/",
+      "image_url": "https://image.torob.com/base/images/4o/S5/4oS5URVG2Q8y1nUb.jpg",
+      "is_adv": false
+    },
+    {
+      "random_key": "42b48a86-7190-4f68-8830-d82cbd07ff06",
+      "name1": "هدفون بی سیم اپل مدل ایرپاد پرو",
+      "name2": "Apple AirPods Pro Wireless Headphones",
+      "price": 298000,
+      "price_text": "از ۲۹۸٫۰۰۰ تومان",
+      "price_text_mode": "active",
+      "shop_text": "در ۱۸۶ فروشگاه",
+      "web_client_absolute_url": "/p/42b48a86-7190-4f68-8830-d82cbd07ff06/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%DB%8C-%D8%B3%DB%8C%D9%85-%D8%A7%D9%BE%D9%84-%D9%85%D8%AF%D9%84-%D8%A7%DB%8C%D8%B1%D9%BE%D8%A7%D8%AF-%D9%BE%D8%B1%D9%88/",
+      "image_url": "https://image.torob.com/base/images/ai/5H/ai5HcDWA8aD3EJXH.jpg",
+      "is_adv": false
+    },
+    {
+      "random_key": "5cc47f91-f279-4732-99db-7c6056899aa1",
+      "name1": "هندزفری بلوتوثی مدل Ultrapods Pro",
+      "name2": "handsfree Bluetooth model UltraPods Pro",
+      "price": 490000,
+      "price_text": "از ۴۹۰٫۰۰۰ تومان",
+      "price_text_mode": "active",
+      "shop_text": "در ۱۰۳ فروشگاه",
+      "web_client_absolute_url": "/p/5cc47f91-f279-4732-99db-7c6056899aa1/%D9%87%D9%86%D8%AF%D8%B2%D9%81%D8%B1%DB%8C-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB%DB%8C-%D9%85%D8%AF%D9%84-ultrapods-pro/",
+      "image_url": "https://image.torob.com/base/images/JP/R4/JPR4iDvKZ-03asZx.jpg",
+      "is_adv": false
+    }
+  ],
+  "count": 1200,
+  "min_price": 0,
+  "max_price": 154998000,
+  "categories": [
+    {
+      "title": "هدفون، هدست و هندزفری",
+      "cat_id": 97,
+      "cat_slug": "هدفون-هدست-و-هندزفری-headphone-and-headset",
+      "brand_id": null,
+      "brand_slug": null,
+      "id": "97",
+      "slug": "هدفون-هدست-و-هندزفری-headphone-and-headset"
+    },
+    {
+      "title": "میکروفون",
+      "cat_id": 266,
+      "cat_slug": "میکروفون-microphone",
+      "brand_id": null,
+      "brand_slug": null,
+      "id": "266",
+      "slug": "میکروفون-microphone"
+    },
+    {
+      "title": "کتاب صوتی و الکترونیکی",
+      "cat_id": 488,
+      "cat_slug": "کتاب-صوتی-و-الکترونیکی",
+      "brand_id": null,
+      "brand_slug": null,
+      "id": "488",
+      "slug": "کتاب-صوتی-و-الکترونیکی"
+    },
+    {
+      "title": "فن خنک کننده موبایل و تبلت",
+      "cat_id": 6018,
+      "cat_slug": "فن-خنک-کننده-موبایل-و-تبلت",
+      "brand_id": null,
+      "brand_slug": null,
+      "id": "6018",
+      "slug": "فن-خنک-کننده-موبایل-و-تبلت"
+    },
+    {
+      "title": "محافظ صفحه نمایش گوشی",
+      "cat_id": 364,
+      "cat_slug": "محافظ-صفحه-نمایش-گوشی-screen-guard",
+      "brand_id": null,
+      "brand_slug": null,
+      "id": "364",
+      "slug": "محافظ-صفحه-نمایش-گوشی-screen-guard"
+    },
+    {
+      "title": "حروف کالیگرافی",
+      "cat_id": 6986,
+      "cat_slug": "حروف-کالیگرافی",
+      "brand_id": null,
+      "brand_slug": null,
+      "id": "6986",
+      "slug": "حروف-کالیگرافی"
+    },
+    {
+      "title": "جزوه و نمونه سوال",
+      "cat_id": 6038,
+      "cat_slug": "جزوه-و-نمونه-سوال",
+      "brand_id": null,
+      "brand_slug": null,
+      "id": "6038",
+      "slug": "جزوه-و-نمونه-سوال"
+    },
+    {
+      "title": "کیبورد",
+      "cat_id": 233,
+      "cat_slug": "کیبورد-keyboard",
+      "brand_id": null,
+      "brand_slug": null,
+      "id": "233",
+      "slug": "کیبورد-keyboard"
+    },
+    {
+      "title": "دسته بازی مخصوص موبایل",
+      "cat_id": 785,
+      "cat_slug": "دسته-بازی-مخصوص-موبایل",
+      "brand_id": null,
+      "brand_slug": null,
+      "id": "785",
+      "slug": "دسته-بازی-مخصوص-موبایل"
+    },
+    {
+      "title": "بلوتوث و هدست کلاه کاسکت",
+      "cat_id": 6637,
+      "cat_slug": "بلوتوث-و-هدست-کلاه-کاسکت",
+      "brand_id": null,
+      "brand_slug": null,
+      "id": "6637",
+      "slug": "بلوتوث-و-هدست-کلاه-کاسکت"
+    }
+  ],
+  "parent_categories": [],
+  "spellcheck": {
+    "is_spellchecked": false,
+    "initial_query": "هدفون بی سیم",
+    "corrected_query": ""
+  }
+}
